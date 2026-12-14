@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
@@ -21,7 +21,6 @@
 <body>
 <div class="app-shell">
 
-<!-- HEADER -->
 <header class="topbar">
     <a class="brand" href="#" data-page="home">
         <img src="assets/images/logo.webp" alt="ARYAN GAME">
@@ -30,7 +29,6 @@
 
 <main>
 
-<!-- HOME -->
 <section class="page active" id="page-home">
 
     <div class="hero"></div>
@@ -47,7 +45,9 @@
 
         <article class="asset-card asset-gme">
             <div class="asset-top">
-                <img class="asset-logo" src="assets/gif/GME.gif" alt="GME">
+                <video class="asset-logo" autoplay muted loop playsinline>
+                    <source src="assets/gif/GME.webm" type="video/webm">
+                </video>
                 <span class="asset-tag">GAME TOKEN</span>
             </div>
             <span class="asset-name">GME Token</span>
@@ -58,7 +58,9 @@
 
         <article class="asset-card asset-prz">
             <div class="asset-top">
-                <img class="asset-logo" src="assets/gif/AGC.gif" alt="AGC">
+                <video class="asset-logo" autoplay muted loop playsinline>
+                    <source src="assets/gif/AGC.webm" type="video/webm">
+                </video>
                 <span class="asset-tag">ARYAN GAME COIN</span>
             </div>
             <span class="asset-name">AGC Token</span>
@@ -69,7 +71,6 @@
 
     </div>
 
-    <!-- LUCKY WHEEL BANNER -->
     <button class="wheel-banner" data-page="wheel" aria-label="Lucky Wheel">
         <img src="assets/images/wheel.webp" alt="Lucky Wheel">
     </button>
@@ -87,32 +88,27 @@
 
     <div class="games-grid">
 
-        <!-- AIR HOCKEY -->
         <button class="game-card hockey-card"
                 data-game="hockey"
                 aria-label="Air Hockey">
         </button>
 
-        <!-- SOCCER -->
         <button class="game-card soccer-card"
                 data-game="soccer"
                 aria-label="Soccer"
-                style="background-image: url('assets/images/soccer.jpg'); background-size: cover; background-position: center;">
+                style="background-image: url('assets/images/soccer.webp'); background-size: cover; background-position: center;">
         </button>
 
-        <!-- BAHG -->
         <button class="game-card bahg-card"
                 data-game="bahg"
                 aria-label="Bahg"
-                style="background-image: url('assets/images/bahg.png'); background-size: cover; background-position: center;">
+                style="background-image: url('assets/images/bahg.webp'); background-size: cover; background-position: center;">
         </button>
 
     </div>
 
 </section>
 
-
-<!-- LUCKY WHEEL -->
 <section class="page" id="page-wheel">
 
     <div class="page-title">
@@ -133,8 +129,6 @@
 
 </section>
 
-
-<!-- GAMES -->
 <section class="page" id="page-games">
 
     <div class="page-title">
@@ -169,8 +163,6 @@
 
 </section>
 
-
-<!-- TOURNAMENTS -->
 <section class="page" id="page-tournaments">
 
     <div class="page-title">
@@ -187,8 +179,6 @@
 
 </section>
 
-
-<!-- LEADERBOARD -->
 <section class="page" id="page-leaderboard">
 
     <div class="page-title">
@@ -205,8 +195,6 @@
 
 </section>
 
-
-<!-- WALLET -->
 <section class="page" id="page-wallet">
 
     <div class="page-title">
@@ -218,14 +206,18 @@
     <div class="wallet-grid">
 
         <article class="asset-card asset-gme">
-            <img class="asset-logo" src="assets/gif/GME.gif" alt="GME">
+            <video class="asset-logo" autoplay muted loop playsinline>
+                <source src="assets/gif/GME.webm" type="video/webm">
+            </video>
             <span class="asset-name">GME Token</span>
             <strong class="asset-value" id="gme-balance-page">—</strong>
             <span class="asset-unit">GME</span>
         </article>
 
         <article class="asset-card asset-prz">
-            <img class="asset-logo" src="assets/gif/AGC.gif" alt="AGC">
+            <video class="asset-logo" autoplay muted loop playsinline>
+                <source src="assets/gif/AGC.webm" type="video/webm">
+            </video>
             <span class="asset-name">AGC Token</span>
             <strong class="asset-value" id="agc-balance-page">—</strong>
             <span class="asset-unit">AGC</span>
@@ -241,14 +233,10 @@
 
 </section>
 
-
-
-<!-- PROFILE -->
 <section class="page" id="page-profile">
 
     <div class="player-profile">
 
-        <!-- PROFILE HEADER -->
         <div class="player-profile-header">
 
             <div class="player-avatar-wrap">
@@ -279,13 +267,11 @@
 
         </div>
 
-        <!-- ONLINE STATUS -->
         <div class="player-presence">
             <span id="player-presence-dot" class="presence-dot"></span>
             <span id="player-presence-text">Checking game status...</span>
         </div>
 
-        <!-- PLAYER OVERVIEW -->
         <div class="player-overview">
 
             <div class="player-level-box">
@@ -315,7 +301,6 @@
 
         </div>
 
-        <!-- GAME STATISTICS -->
         <div class="player-games-heading">
             <div>
                 <span class="eyebrow">YOUR PERFORMANCE</span>
@@ -325,7 +310,6 @@
 
         <div class="player-game-list">
 
-            <!-- AIR HOCKEY -->
             <article class="player-game-card">
 
                 <div class="player-game-top">
@@ -369,8 +353,6 @@
 
             </article>
 
-
-            <!-- SOCCER STARS -->
             <article class="player-game-card">
 
                 <div class="player-game-top">
@@ -414,8 +396,6 @@
 
             </article>
 
-
-            <!-- BANG BANG -->
             <article class="player-game-card">
 
                 <div class="player-game-top">
@@ -461,7 +441,6 @@
 
         </div>
 
-        <!-- PROFILE FOOTER -->
         <div class="player-profile-footer">
 
             <span class="profile-footer-icon">♛</span>
@@ -481,11 +460,8 @@
 
 </section>
 
-
 </main>
 
-
-<!-- BOTTOM NAVIGATION -->
 <nav class="bottom-nav">
 
     <button class="nav-item active" data-page="home">
@@ -500,7 +476,6 @@
         </span>
         <small>Home</small>
     </button>
-
 
     <button class="nav-item" data-page="tournaments">
         <span class="nav-icon">
@@ -518,7 +493,6 @@
         <small>Tournaments</small>
     </button>
 
-
     <button class="nav-item" data-page="leaderboard">
         <span class="nav-icon">
             <svg viewBox="0 0 24 24" fill="none"
@@ -535,7 +509,6 @@
         <small>Leaderboard</small>
     </button>
 
-
     <button class="nav-item" data-page="wallet">
         <span class="nav-icon">
             <svg viewBox="0 0 24 24" fill="none"
@@ -550,7 +523,6 @@
         </span>
         <small>Wallet</small>
     </button>
-
 
     <button class="nav-item" data-page="profile">
         <span class="nav-icon">
@@ -577,3 +549,4 @@
 
 </body>
 </html>
+```

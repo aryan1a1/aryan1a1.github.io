@@ -1,0 +1,246 @@
+/* =====================================
+   ARYAN GAME - GAMES PAGE ONLY
+===================================== */
+
+/* GAMES LIST */
+
+#page-games .games-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* GAME CARD */
+
+#page-games .game-card {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 8px;
+  overflow: hidden;
+  text-align: left;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 17px;
+  background: linear-gradient(145deg, #191919, #101010 75%);
+  box-shadow: 0 8px 24px rgba(0,0,0,.2);
+  transition: border-color .2s ease, transform .2s ease;
+}
+
+#page-games .game-card:active {
+  transform: scale(.985);
+}
+
+#page-games .game-card:hover {
+  border-color: rgba(215,173,88,.5);
+}
+
+/* LARGE GAME IMAGE */
+
+#page-games .game-cover {
+  display: block;
+  width: 100%;
+  height: clamp(185px, 52vw, 270px);
+  flex: 0 0 auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 11px;
+  background: #090909;
+}
+
+/* CARD BOTTOM */
+
+#page-games .game-card-bottom {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding-top: 7px;
+}
+
+/* SLIM GAME INFO BOX */
+
+#page-games .game-info-box {
+  width: 100%;
+  min-width: 0;
+  min-height: 43px;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 10px;
+  padding: 7px 12px;
+
+  border: 1px solid rgba(215,173,88,.18);
+  border-radius: 9px;
+
+  background: linear-gradient(
+      135deg,
+      rgba(215,173,88,.075),
+      rgba(255,255,255,.025)
+  );
+}
+
+/* GAME NAME - LEFT */
+
+#page-games .game-info-box h3 {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -.25px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* USDT PRICE - RIGHT */
+
+#page-games .game-price {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 5px;
+  margin-left: auto;
+
+  white-space: nowrap;
+  direction: ltr;
+
+  color: var(--gold-light);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+#page-games .game-price img {
+  width: 17px;
+  height: 17px;
+  object-fit: contain;
+}
+
+#page-games .game-price small {
+  color: #999;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .4px;
+}
+
+/* DEPOSIT BALANCE CARD */
+
+#page-games .games-deposit-card {
+  position: relative;
+  margin: 0 0 25px;
+  padding: 17px 18px 18px;
+  min-height: 112px;
+
+  border: 1px solid rgba(215,173,88,.30);
+  border-radius: 16px;
+
+  background:
+      radial-gradient(
+          ellipse at 92% 8%,
+          rgba(215,173,88,.17),
+          transparent 43%
+      ),
+      linear-gradient(
+          135deg,
+          #201c14 0%,
+          #15130f 48%,
+          #101010 100%
+      );
+
+  box-shadow: 0 10px 28px rgba(0,0,0,.24);
+}
+
+#page-games .games-deposit-card::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 18px;
+  bottom: 18px;
+  width: 3px;
+
+  border-radius: 3px 0 0 3px;
+
+  background: linear-gradient(
+      180deg,
+      transparent,
+      var(--gold),
+      transparent
+  );
+
+  opacity: .8;
+}
+
+#page-games .games-deposit-card .balance-label {
+  color: #d7c8a8;
+  font-size: 10px;
+  letter-spacing: 1.25px;
+}
+
+#page-games .games-deposit-card .balance-tag {
+  padding: 5px 9px;
+  color: var(--gold-light);
+  background: rgba(215,173,88,.07);
+  border-color: rgba(215,173,88,.27);
+  border-radius: 6px;
+  font-size: 8px;
+  letter-spacing: .65px;
+}
+
+#page-games .games-deposit-card .main-balance-value {
+  gap: 8px;
+  margin-top: 13px;
+  direction: ltr;
+  justify-content: flex-start;
+}
+
+#page-games .games-deposit-card .main-balance-value strong {
+  color: #fff7e6;
+  font-size: clamp(27px, 7vw, 35px);
+  line-height: 1;
+  letter-spacing: -1px;
+  font-variant-numeric: tabular-nums;
+}
+
+#page-games .games-deposit-card .main-balance-value img {
+  width: 23px;
+  height: 23px;
+  object-fit: contain;
+}
+
+#page-games .games-deposit-card .main-balance-value span {
+  color: #b7ad98;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .7px;
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 360px) {
+
+  #page-games .game-cover {
+      height: 180px;
+  }
+
+  #page-games .game-info-box {
+      min-height: 40px;
+      padding: 6px 9px;
+      gap: 6px;
+  }
+
+  #page-games .game-info-box h3 {
+      font-size: 12px;
+  }
+
+  #page-games .game-price {
+      gap: 3px;
+      font-size: 11px;
+  }
+
+  #page-games .game-price img {
+      width: 15px;
+      height: 15px;
+  }
+}

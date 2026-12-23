@@ -1,0 +1,291 @@
+/* ARYAN GAME - HOME PAGE STYLES */
+.balance-section {
+  margin-bottom: 31px;
+}
+.wheel-section {
+  margin-bottom: 28px;
+}
+.wheel-banner {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 8.5;
+  min-height: 175px;
+  max-height: 270px;
+  overflow: hidden;
+  border: 1px solid rgba(215,173,88,.28);
+  border-radius: 18px;
+  background: #17130c;
+  text-align: left;
+}
+.wheel-banner > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.wheel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.35) 55%, transparent);
+}
+.wheel-banner-content {
+  position: absolute;
+  inset: 0;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.wheel-kicker {
+  color: var(--gold-light);
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+.wheel-banner-content strong {
+  color: #fff;
+  font-size: clamp(25px, 7vw, 37px);
+  line-height: .98;
+  font-weight: 900;
+  letter-spacing: -1px;
+  margin-top: 8px;
+}
+.wheel-cta {
+  margin-top: 13px;
+  color: var(--gold-light);
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+.daily-reward-card {
+  width: 100%;
+  min-height: 100px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: linear-gradient(110deg, rgba(215,173,88,.09), #141414 65%);
+  border: 1px solid rgba(215,173,88,.25);
+  border-radius: 13px;
+}
+.daily-reward-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.daily-reward-label {
+  color: var(--gold);
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  margin-bottom: 5px;
+}
+.daily-reward-info h3 {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+}
+.daily-reward-amount {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 7px;
+  color: var(--gold-light);
+  font-size: 12px;
+  font-weight: 900;
+}
+.daily-reward-amount img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+.daily-reward-amount small {
+  color: #999;
+  font-size: 8px;
+}
+
+
+/* =========================================
+   HOME PAGE - ORIGINAL GAME CARDS
+   ========================================= */
+
+   #page-home .games-section {
+    margin-bottom: 32px;
+}
+
+#page-home .games-section .games-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#page-home .games-section .game-card {
+    width: 100%;
+    min-height: 100px;
+    height: 100px;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+
+    padding: 8px 13px 8px 8px;
+
+    overflow: hidden;
+    text-align: left;
+
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 13px;
+
+    background: linear-gradient(
+        110deg,
+        #171717,
+        #101010
+    );
+
+    box-shadow: none;
+
+    transition:
+        border-color .2s ease,
+        transform .2s ease;
+}
+
+#page-home .games-section .game-card:active {
+    transform: scale(.985);
+}
+
+#page-home .games-section .game-card:hover {
+    border-color: rgba(215,173,88,.5);
+}
+
+/* GAME IMAGE */
+
+#page-home .games-section .game-cover {
+    position: relative;
+
+    display: block;
+
+    flex: 0 0 112px;
+
+    width: 112px;
+    height: 82px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 9px;
+    background: #090909;
+}
+
+/* GAME INFORMATION */
+
+#page-home .games-section .game-content {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    padding: 0;
+}
+
+/* CATEGORY */
+
+#page-home .games-section .game-category {
+    display: block;
+
+    color: var(--gold);
+
+    font-size: 8px;
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 5px;
+}
+
+/* GAME TITLE */
+
+#page-home .games-section .game-content h3 {
+    color: #fff;
+
+    font-size: 16px;
+    font-weight: 800;
+
+    letter-spacing: -.3px;
+}
+
+/* ENTRY PRICE */
+
+#page-home .games-section .game-price {
+    flex: 0 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    margin-top: 0;
+    margin-left: auto;
+
+    white-space: nowrap;
+
+    color: var(--gold-light);
+
+    font-size: 11px;
+    font-weight: 800;
+}
+
+#page-home .games-section .game-price img {
+    width: 20px;
+    height: 20px;
+
+    object-fit: contain;
+}
+
+#page-home .games-section .game-price small {
+    color: #999;
+    font-size: 8px;
+}
+
+/* MOBILE */
+
+@media (max-width: 360px) {
+
+    #page-home .games-section .game-card {
+        gap: 10px;
+        padding-right: 9px;
+    }
+
+    #page-home .games-section .game-cover {
+        flex-basis: 95px;
+        width: 95px;
+        height: 76px;
+    }
+
+    #page-home .games-section .game-content h3 {
+        font-size: 14px;
+    }
+
+    #page-home .games-section .game-category {
+        font-size: 7px;
+        letter-spacing: .5px;
+    }
+
+    #page-home .games-section .game-price {
+        gap: 3px;
+    }
+}

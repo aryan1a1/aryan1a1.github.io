@@ -1,0 +1,106 @@
+/* ARYAN GAME - PROFILE PAGE STYLES */
+.fastpay-email-card {
+  margin-top: 18px;
+  padding: 18px;
+  background: linear-gradient(145deg, #171717, #101010);
+  border: 1px solid rgba(215,173,88,.22);
+  border-radius: 16px;
+  box-shadow: 0 9px 26px rgba(0,0,0,.18);
+}
+.fastpay-email-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.fastpay-email-heading .eyebrow {
+  margin-bottom: 5px;
+}
+.fastpay-email-heading h3 {
+  color: #f5f2eb;
+  font-size: 17px;
+  font-weight: 800;
+}
+.fastpay-email-description {
+  margin: 11px 0 17px;
+  color: #96928a;
+  font-size: 11px;
+  line-height: 1.7;
+}
+.fastpay-email-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #c9c1ae;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .4px;
+}
+.fastpay-email-input {
+  width: 100%;
+  height: 46px;
+  padding: 0 13px;
+  color: #f5f2eb;
+  background: #0b0b0b;
+  border: 1px solid rgba(255,255,255,.11);
+  border-radius: 9px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+  direction: ltr;
+  text-align: left;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.fastpay-email-input::placeholder {
+  color: #666;
+}
+.fastpay-email-input:focus {
+  border-color: rgba(215,173,88,.65);
+  box-shadow: 0 0 0 3px rgba(215,173,88,.08);
+}
+.fastpay-save-button {
+  width: 100%;
+  height: 43px;
+  margin-top: 11px;
+  color: #17130b;
+  background: linear-gradient(135deg, #f0d18a, #c99a43);
+  border: 0;
+  border-radius: 9px;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  box-shadow: 0 5px 15px rgba(215,173,88,.10);
+}
+.fastpay-save-button:active {
+  transform: scale(.985);
+}
+.fastpay-email-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 10px;
+  background: rgba(215,173,88,.055);
+  border: 1px solid rgba(215,173,88,.12);
+  border-radius: 8px;
+}
+.fastpay-note-icon {
+  flex-shrink: 0;
+  width: 15px;
+  height: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-light);
+  border: 1px solid rgba(215,173,88,.55);
+  border-radius: 50%;
+  font-size: 9px;
+  font-weight: 800;
+}
+.fastpay-email-note p {
+  color: #a49d8f;
+  font-size: 9px;
+  line-height: 1.7;
+}
+.fastpay-email-note strong {
+  color: var(--gold-light);
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+    <meta name="description" content="ARYAN GAME - Play, compete and earn.">
+    <title>ARYAN GAME</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/games.css">
+    <link rel="stylesheet" href="css/wallet.css">
+    <link rel="stylesheet" href="css/leaderboard.css">
+    <link rel="stylesheet" href="css/profile.css">
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/wallet.js" defer></script>
+    <script src="js/profile.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+<div class="app-shell">
+    <header class="topbar">
+        <a href="#" class="brand" data-page="home">
+            <img src="assets/images/logo.png" alt="Aryan Game">
+        </a>
+        <div class="header-right">
+            <span class="online-indicator"></span>
+            <span class="header-label">GAME ARENA</span>
+        </div>
+    </header>
+
+    <main>
+        <div id="pages-container" aria-live="polite">
+            <section class="page active" id="page-loading">
+                <div class="page-heading"><h1>Loading <span>ARYAN GAME</span></h1><p>Please wait...</p></div>
+            </section>
+        </div>
+    </main>
+
+    <nav class="bottom-nav">
+<button class="nav-item active" data-page="home">
+<span class="nav-icon">⌂</span>
+<small>Home</small>
+</button>
+<button class="nav-item" data-page="games">
+<span class="nav-icon">▣</span>
+<small>Games</small>
+</button>
+<button class="nav-item" data-page="wallet">
+<span class="nav-icon">◈</span>
+<small>Wallet</small>
+</button>
+<button class="nav-item" data-page="leaderboard">
+<span class="nav-icon">♛</span>
+<small>Ranks</small>
+</button>
+<button class="nav-item" data-page="profile">
+<span class="nav-icon">♙</span>
+<small>Profile</small>
+</button>
+</nav>
+    <div aria-hidden="true" class="transaction-modal" id="transaction-modal">
+<div class="transaction-backdrop" data-modal-close=""></div>
+<section aria-labelledby="transaction-title" aria-modal="true" class="transaction-dialog" role="dialog">
+<button aria-label="Close" class="transaction-close" data-modal-close="" type="button">×</button>
+<div class="transaction-dialog-heading">
+<span class="transaction-eyebrow" id="transaction-eyebrow">WALLET</span>
+<h2 id="transaction-title">Deposit <span>USDT</span></h2>
+<p id="transaction-description">Enter the amount you want to add to your game balance.</p>
+</div>
+<form class="transaction-form" id="deposit-form" novalidate="">
+<label for="deposit-amount">Amount</label>
+<div class="transaction-amount-field">
+<input autocomplete="off" id="deposit-amount" inputmode="decimal" max="1000000" min="0.01" placeholder="1.05" required="" step="0.000001" type="number"/>
+<span><img alt="" src="assets/images/tether.png"/> USDT</span>
+</div>
+<p class="transaction-hint">You can enter decimal amounts, for example 1.05 USDT.</p>
+<button class="transaction-submit deposit-submit" type="submit">Continue to Payment</button>
+</form>
+<form class="transaction-form" hidden="" id="withdraw-form" novalidate="">
+<div class="transaction-detail-row">
+<span>Available prize balance</span>
+<strong><span id="withdraw-available-balance">—</span> USDT</strong>
+</div>
+<label for="withdraw-amount">Withdrawal amount</label>
+<div class="transaction-amount-field">
+<input autocomplete="off" id="withdraw-amount" inputmode="decimal" max="1000000" min="0.01" placeholder="1.05" required="" step="0.000001" type="number"/>
+<span><img alt="" src="assets/images/tether.png"/> USDT</span>
+</div>
+<p class="transaction-hint">Only your Prize Balance can be withdrawn.</p>
+<label for="withdraw-fastpay-email">FastPay email</label>
+<div class="transaction-readonly-email" id="withdraw-fastpay-email">Not added</div>
+<button class="transaction-submit withdraw-submit" type="submit">Submit Withdrawal Request</button>
+</form>
+<p class="transaction-disclaimer">Payment and withdrawal processing will be activated after the secure wallet backend is connected. No funds will move yet.</p>
+</section>
+</div>
+    <div class="toast" id="toast"></div>
+</div>
+</body>
+</html>
